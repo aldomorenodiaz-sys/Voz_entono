@@ -1,6 +1,6 @@
 import 'dart:math' as math;
 
-import 'package:material_ui/material_ui.dart';
+import 'package:flutter/material.dart';
 import 'package:flutter/scheduler.dart';
 
 import '../../core/layout/breakpoints.dart';
@@ -19,11 +19,17 @@ class TunerScreen extends StatefulWidget {
 
 class _TunerScreenState extends State<TunerScreen>
     with SingleTickerProviderStateMixin {
-  late final Ticker _ticker = createTicker(_onTick);
+  late final Ticker _ticker;
   bool _listening = false;
   NoteReading? _reading;
   double _a4 = 440;
   Notation _notation = Notation.latin;
+
+  @override
+  void initState() {
+    super.initState();
+    _ticker = createTicker(_onTick);
+  }
 
   // Demostración: simula una voz cantando La4 con ligeras variaciones.
   void _onTick(Duration t) {
@@ -80,7 +86,8 @@ class _TunerScreenState extends State<TunerScreen>
             crossAxisAlignment: CrossAxisAlignment.stretch,
             children: [
               const PreviewBanner(
-                text: 'Modo demostración: la aguja simula una voz. El micrófono real se conecta en la siguiente etapa.',
+                text:
+                    'Modo demostración: la aguja simula una voz. El micrófono real se conecta en la siguiente etapa.',
               ),
               const SizedBox(height: 20),
               AdaptiveLayout(

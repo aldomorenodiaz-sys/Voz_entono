@@ -1,6 +1,6 @@
 import 'dart:async';
 
-import 'package:material_ui/material_ui.dart';
+import 'package:flutter/material.dart';
 import 'package:go_router/go_router.dart';
 
 import '../../core/layout/breakpoints.dart';
@@ -68,8 +68,9 @@ class _SplashScreenState extends State<SplashScreen>
 
     return Theme(
       data: Theme.of(context).copyWith(
-        colorScheme: Theme.of(context).colorScheme
-            .copyWith(onSurface: Colors.white),
+        colorScheme: Theme.of(
+          context,
+        ).colorScheme.copyWith(onSurface: Colors.white),
       ),
       child: Scaffold(
         backgroundColor: AppColors.ink,

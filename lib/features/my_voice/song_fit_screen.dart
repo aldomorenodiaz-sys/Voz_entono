@@ -1,4 +1,4 @@
-import 'package:material_ui/material_ui.dart';
+import 'package:flutter/material.dart';
 
 import '../../core/theme/app_colors.dart';
 import '../../core/widgets/common.dart';
@@ -14,7 +14,8 @@ class SongFitScreen extends StatelessWidget {
     );
     return AppPage(
       title: '¿Me queda esta canción?',
-      subtitle: 'Hazla sonar o elige su tonalidad. Te decimos si está en tu rango y a qué tono bajarla o subirla.',
+      subtitle:
+          'Hazla sonar o elige su tonalidad. Te decimos si está en tu rango y a qué tono bajarla o subirla.',
       maxWidth: 820,
       children: [
         const PreviewBanner(),

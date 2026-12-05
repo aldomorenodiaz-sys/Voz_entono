@@ -1,4 +1,4 @@
-import 'package:material_ui/material_ui.dart';
+import 'package:flutter/material.dart';
 
 import '../../core/layout/responsive.dart';
 import '../../core/music/notes.dart';
@@ -80,7 +80,8 @@ class _ScaleScreenState extends State<ScaleScreen> {
 
     return AppPage(
       title: 'Modo escala',
-      subtitle: 'Canta sobre la canción y la app te avisa cuando te sales de la escala.',
+      subtitle:
+          'Canta sobre la canción y la app te avisa cuando te sales de la escala.',
       children: [
         const PreviewBanner(),
         const SizedBox(height: 20),

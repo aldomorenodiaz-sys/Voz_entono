@@ -1,4 +1,4 @@
-import 'package:material_ui/material_ui.dart';
+import 'package:flutter/material.dart';
 
 import '../../core/layout/breakpoints.dart';
 import '../../core/music/notes.dart';
@@ -27,7 +27,8 @@ class _HarmonyScreenState extends State<HarmonyScreen> {
 
     return AppPage(
       title: 'Primera y segunda voz',
-      subtitle: 'Elige el tono y el intervalo. Mientras la canción suena, la app te marca en vivo la nota de tu segunda voz.',
+      subtitle:
+          'Elige el tono y el intervalo. Mientras la canción suena, la app te marca en vivo la nota de tu segunda voz.',
       children: [
         const PreviewBanner(),
         const SizedBox(height: 20),
@@ -129,8 +130,10 @@ class _NotePill extends StatelessWidget {
     ),
     child: Text(
       noteName(pc),
-      style: Theme.of(context).textTheme.titleSmall
-          ?.copyWith(color: color, fontWeight: FontWeight.w700),
+      style: Theme.of(context).textTheme.titleSmall?.copyWith(
+        color: color,
+        fontWeight: FontWeight.w700,
+      ),
     ),
   );
 }

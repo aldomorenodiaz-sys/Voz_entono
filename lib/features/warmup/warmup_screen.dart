@@ -1,4 +1,4 @@
-import 'package:material_ui/material_ui.dart';
+import 'package:flutter/material.dart';
 
 import '../../core/layout/responsive.dart';
 import '../../core/theme/app_colors.dart';
@@ -102,7 +102,8 @@ class WarmupScreen extends StatelessWidget {
 
     return AppPage(
       title: 'Calentamiento diario',
-      subtitle: 'Una rutina corta para cuidar tu voz. Hazla cada día y no pierdas tu racha.',
+      subtitle:
+          'Una rutina corta para cuidar tu voz. Hazla cada día y no pierdas tu racha.',
       children: [
         AdaptiveLayout(
           compact: (_) => Column(
