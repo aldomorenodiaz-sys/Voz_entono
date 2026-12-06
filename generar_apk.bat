@@ -4,9 +4,15 @@ setlocal
 title Voz en Tono - Generar APK
 cd /d "%~dp0"
 
-rem Usa flutter del PATH o, si no esta, la instalacion en C:\src\flutter
-set "FLUTTER=flutter"
-where flutter >nul 2>nul || set "FLUTTER=C:\src\flutter\bin\flutter.bat"
+rem Busca la ruta completa de flutter.bat (PATH) o usa C:\src\flutter como respaldo.
+rem Hace falta la ruta completa: con solo "flutter" no encuentra su propia carpeta.
+set "FLUTTER="
+for /f "delims=" %%i in ('where flutter.bat 2^>nul') do if not defined FLUTTER set "FLUTTER=%%i"
+if not defined FLUTTER set "FLUTTER=C:\src\flutter\bin\flutter.bat"
+if not exist "%FLUTTER%" (
+  echo No se encontro Flutter. Instala Flutter o ajusta la ruta en este archivo.
+  goto :error
+)
 
 echo.
 echo ==========================================
