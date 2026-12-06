@@ -1,4 +1,4 @@
-import 'package:material_ui/material_ui.dart';
+import 'package:flutter/material.dart';
 import 'package:go_router/go_router.dart';
 
 import '../../features/feature_catalog.dart';
@@ -191,7 +191,8 @@ class PreviewBanner extends StatelessWidget {
           const SizedBox(width: 10),
           Expanded(
             child: Text(
-              text ?? 'Vista previa del diseño. El motor de audio se conecta en la siguiente etapa.',
+              text ??
+                  'Vista previa del diseño. El motor de audio se conecta en la siguiente etapa.',
               style: Theme.of(context).textTheme.bodySmall,
             ),
           ),

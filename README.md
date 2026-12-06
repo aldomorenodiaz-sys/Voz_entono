@@ -22,7 +22,7 @@ El motor de audio (micrófono, detección de tono YIN/MPM y detección de tonali
 
 ## Cómo ejecutarla
 
-Requiere [Flutter](https://docs.flutter.dev/get-started/install) 3.50 o superior.
+Requiere [Flutter](https://docs.flutter.dev/get-started/install) 3.32 o superior (probado en 3.32 y 3.50).
 
 ```bash
 flutter pub get
